@@ -12,6 +12,8 @@ This repository contains my portfolio of data analytics projects, including Powe
   - Revenue growth was driven mainly by a **higher number of orders**, while **average order value** fell significantly.
   - Only **3 of 18 stores** met or exceeded their revenue targets.
   - **Cầu Giấy** and **Hai Bà Trưng** were the top two districts by revenue.
+![Dashboard Preview](./projects/KPIM/kpim-overview.png)
+
 ### [Apartment Price Analysis in Hanoi](./projects/apartment_price)
 - **Tools**: Python (Crawl, Clean, EDA) & Power BI  
 - **Key Insights**:
